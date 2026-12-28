@@ -22,7 +22,7 @@ The solution follows best practices in **Data Engineering**, **Information Retri
 
 **Offline phase (Indexing):**
 1. Data collection from **NewsAPI**
-2. Text preprocessing and document creation
+2. Data extraction et structuring
 3. Embedding generation using **Ollama (nomic-embed-text)**
 4. Persistent storage in **ChromaDB**
 
